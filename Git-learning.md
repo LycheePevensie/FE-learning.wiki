@@ -3,16 +3,19 @@
 ### 创建版本库：  
 初始化一个Git仓库，使用git init命令。  
 
+<font color=gray size=5>
 添加文件到Git仓库，分两步：  
 
 第一步，使用命令git add <file>，注意，可反复多次使用，添加多个文件；  
 
 第二步，使用命令git commit，完成。  
+</font>
 
 ### 状态  
 要随时掌握工作区的状态，使用git status命令。  
 
 如果git status告诉你有文件被修改过，用git diff可以查看修改内容。  
+git diff HEAD -- readme.txt 查看工作区和版本库里面最新版本的区别
 
 ### 版本回退  
 
@@ -30,3 +33,16 @@ HEAD指向的版本就是当前版本，因此，Git允许我们在版本的历�
 git reset --hard 3628164  
 hard+版本号
 
+### 撤销修改  
+git checkout -- file可以丢弃工作区的修改  
+
+场景1：当你改乱了工作区某个文件的内容，想直接丢弃工作区的修改时，用命令git checkout -- file。  
+命令git checkout -- readme.txt意思就是，把readme.txt文件在工作区的修改全部撤销，这里有两种情况：
+
+一种是readme.txt自修改后还没有被放到暂存区，现在，撤销修改就回到和版本库一模一样的状态；
+
+一种是readme.txt已经添加到暂存区后，又作了修改，现在，撤销修改就回到添加到暂存区后的状态。
+
+总之，就是让这个文件回到最近一次git commit或git add时的状态。
+
+场景2：当你不但改乱了工作区某个文件的内容，还添加到了暂存区时，想丢弃修改，分两步，第一步用命令git reset HEAD file，就回到了场景1，第二步按场景1操作。

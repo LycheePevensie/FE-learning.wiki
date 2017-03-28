@@ -60,3 +60,15 @@ git checkout -- file可以丢弃工作区的修改
 要克隆一个仓库，首先必须知道仓库的地址，然后使用git clone命令克隆。
 $ git clone git@github.com:github账户名/库名.git
 Git支持多种协议，包括https，但通过ssh支持的原生git协议速度最快。
+
+### 创建与合并分支  
+
+$ git checkout master 切换分支  
+git checkout命令加上-b参数表示创建并切换  
+$ git checkout -b dev（dev branch name）  
+相当于以下两条命令：
+$ git branch dev
+$ git checkout dev
+
+git branch命令查看当前分支，当前分支前面会标一个*号  
+

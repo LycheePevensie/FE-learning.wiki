@@ -96,5 +96,6 @@ git status也可以告诉我们冲突的文件
 ### 分支管理
 
 git merge --no-ff -m "merge with no-ff" dev  
+
 --no-ff参数，表示禁用Fast forward，Git就会在merge时生成一个新的commit，从分支历史上就可以看出分支信息  
 -m参数，commit描述  

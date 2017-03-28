@@ -1,4 +1,5 @@
 [Mac下使用SSH(密钥)访问Github](http://www.cnblogs.com/peteremperor/p/6135809.html) . 
+[常用 Git 命令清单](http://www.ruanyifeng.com/blog/2015/12/git-cheat-sheet.html)  
 
 ### 创建版本库：  
 初始化一个Git仓库，使用git init命令。  

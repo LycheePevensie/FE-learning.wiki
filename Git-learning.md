@@ -92,3 +92,9 @@ git log --graph ：看分支合并图。
 git status也可以告诉我们冲突的文件  
 
 当Git无法自动合并分支时，就必须首先解决冲突。解决冲突后，再提交，合并完成。  
+
+### 分支管理
+
+git merge --no-ff -m "merge with no-ff" dev  
+--no-ff参数，表示禁用Fast forward，Git就会在merge时生成一个新的commit，从分支历史上就可以看出分支信息  
+-m参数，commit描述  

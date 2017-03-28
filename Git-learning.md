@@ -10,26 +10,23 @@
 第二步，使用命令git commit，完成。  
 
 ### 状态  
-要随时掌握工作区的状态，使用git status命令。  
+git status 掌握工作区的状态  
 
-如果git status告诉你有文件被修改过，用git diff可以查看修改内容。  
+git diff 工作区修改后可以查看修改内容。  
 git diff HEAD -- readme.txt 查看工作区和版本库里面最新版本的区别
 
 ### 版本回退  
 
-HEAD指向的版本就是当前版本，因此，Git允许我们在版本的历史之间穿梭，使用命令git reset --hard commit_id。
-
+git reset --hard commit_id   
+hard+版本号 
+HEAD指向的版本就是当前版本，因此，Git允许我们在版本的历史之间穿梭。
 上一个版本就是HEAD^，上上一个版本就是HEAD^^，当然往上100个版本写成HEAD~100  
 
-穿梭前，用git log可以查看提交历史，以便确定要回退到哪个版本。 
- 
-如果嫌输出信息太多，看得眼花缭乱的，可以试试加上--pretty=oneline参数；  
+git log 查看提交历史，以便确定要回退到哪个版本。 
+--pretty=oneline参数：如果嫌输出信息太多可以加上；  
 类似3628164...882e1e0的是commit id（版本号）
 
-要重返未来，用git reflog查看命令历史，以便确定要回到未来的哪个版本。
-
-git reset --hard 3628164  
-hard+版本号
+git reflog 查看命令历史，以便确定要回到未来的哪个版本。
 
 ### 撤销修改  
 git checkout -- file可以丢弃工作区的修改  
@@ -46,7 +43,7 @@ git checkout -- file可以丢弃工作区的修改
 场景2：当你不但改乱了工作区某个文件的内容，还添加到了暂存区时，想丢弃修改，分两步，第一步用命令git reset HEAD file，就回到了场景1，第二步按场景1操作。  
 
 ### 删除文件  
-命令git rm用于删除一个文件  
+git rm 删除一个文件  
 
 ### 添加远程库  
 要关联一个远程库，使用命令git remote add origin git@server-name:path/repo-name.git；
@@ -77,7 +74,7 @@ Git鼓励大量使用分支：
 $ git branch <name>
 $ git checkout <name>
 
-合并某分支到当前分支：git merge <name>
-git merge命令用于合并指定分支到当前分支
+合并某分支到当前分支：git merge <name>  
+合并指定分支到当前分支
 
 删除分支：git branch -d <name>

@@ -43,9 +43,11 @@ git checkout -- file可以丢弃工作区的修改
 场景2：当你不但改乱了工作区某个文件的内容，还添加到了暂存区时，想丢弃修改，分两步，第一步用命令git reset HEAD file，就回到了场景1，第二步按场景1操作。  
 
 ### 删除文件  
+
 git rm 删除一个文件  
 
 ### 添加远程库  
+
 要关联一个远程库，使用命令git remote add origin git@server-name:path/repo-name.git；
 （git remote add origin git@github.com:github账户名/库名.git）
 
@@ -54,8 +56,11 @@ git rm 删除一个文件
 此后，每次本地提交后，只要有必要，就可以使用命令git push origin master推送最新修改；  
 
 ### 克隆远程库  
-要克隆一个仓库，首先必须知道仓库的地址，然后使用git clone命令克隆。  
+
+要克隆一个仓库，首先必须知道仓库的地址，然后使用git clone命令克隆。 
+ 
 $ git clone git@github.com:github账户名/库名.git  
+
 Git支持多种协议，包括https，但通过ssh支持的原生git协议速度最快。  
 
 ### 创建与合并分支  

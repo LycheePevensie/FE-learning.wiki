@@ -78,3 +78,9 @@ $ git checkout <name>
 合并指定分支到当前分支
 
 删除分支：git branch -d <name>
+
+### 解决冲突
+
+git log --graph ：看分支合并图。
+git status也可以告诉我们冲突的文件
+当Git无法自动合并分支时，就必须首先解决冲突。解决冲突后，再提交，合并完成。
